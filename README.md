@@ -1,6 +1,6 @@
 # Progressive Feature Reduction for Network Intrusion Detection
 
-An MSc dissertation project examining whether smaller predictor sets preserve overall detection performance and detection of individual attack categories.
+A MSc dissertation project examining whether smaller predictor sets preserve overall detection performance and detection of individual attack categories.
 
 The study evaluates Logistic Regression, Random Forest and XGBoost separately on corrected CICIDS2017 and RT-IoT2022.
 
