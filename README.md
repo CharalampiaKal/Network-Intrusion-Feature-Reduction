@@ -88,6 +88,33 @@ The workflow uses Python, NumPy, pandas, SciPy, scikit-learn, XGBoost, joblib an
 
 Saved outputs document completed experiments. Subsequent source refactoring was checked for syntax and with targeted small-data tests. A complete end-to-end rerun after the latest refactoring has not yet been performed.
 
+## Reproducibility and Notebook Versions
+
+The repository contains two notebooks:
+
+- **Dissertation_Charalampia_Kalyva.ipynb** – The original experimental notebook containing the recorded results presented in the dissertation.
+
+- **Kalyva_Feature_Reduction_Reproduction.ipynb** – A revised notebook designed to reproduce the experiments directly from the source datasets without requiring pre-existing session files, personal Google Drive directories or external recovery scripts.
+
+### Supporting Files
+
+- **requirements.txt** – Python package dependencies and versions.
+- **check_notebook.py** – Basic code and consistency checks.
+
+### How to Reproduce the Experiments
+
+1. Open Kalyva_Feature_Reduction_Reproduction.ipynb in Google Colab.
+2. Start a fresh runtime with sufficient memory and storage.
+3. Run all cells in sequential order.
+
+The notebook automatically downloads and verifies both datasets, performs preprocessing, trains the models and evaluates their performance.
+
+### Verification Status
+
+The revised workflow was rerun in Google Colab. Following a runtime interruption, execution resumed from saved intermediate results. All six held-out model comparisons, chronological evaluation results and ranking stability summaries matched the original results.
+
+A complete uninterrupted execution of the revised notebook remains unverified.
+
 ## Author
 
 Charalampia Kalyva  
